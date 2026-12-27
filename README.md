@@ -1,12 +1,14 @@
 
 
-https://github.com/user-attachments/assets/c88f6ec7-5e9e-42bc-ba80-46f4f0855ff8
 
 # StotraVani — Custom-Trained Sanskrit Chanting Voice
 **An AI-powered Sanskrit Stotra and Chanting Voice, fine-tuned on traditional recordings to preserve the authentic voice, pronunciation, rhythm, and depth of classical Sanskrit recitation.**
 
 ![StotraVani
-Demo](https://github.com/user-attachments/assets/88201561-ef70-47a9-b494-f853e29c6263)
+Demo]
+
+https://github.com/user-attachments/assets/c88f6ec7-5e9e-42bc-ba80-46f4f0855ff8
+
 
 ## 1. Project Overview
 
