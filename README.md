@@ -2,7 +2,7 @@
 **An AI-powered Sanskrit Stotra and Chanting Voice, fine-tuned on traditional recordings to preserve the authentic voice, pronunciation, rhythm, and depth of classical Sanskrit recitation.**
 
 ![StotraVani
-Demo](https://github.com/dch2238/StotraVani/blob/main/VS_by_Dr.CSS1.mp4)
+Demo](https://github.com/user-attachments/assets/88201561-ef70-47a9-b494-f853e29c6263)
 
 ## 1. Project Overview
 
